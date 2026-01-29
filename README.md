@@ -1,6 +1,6 @@
 ## Calculadora de Partidas Rankeadas
 
-Projeto desenvolvido para o desafio da DIO que calcula o saldo e nível de um jogador baseado em vitórias e derrotas.
+Projeto desenvolvido para o desafio do Bootcamp "Blip - Logica de Programação com JavaScript" DIO que calcula o saldo e nível de um jogador baseado em vitórias e derrotas.
 
 ## Desafio
 
